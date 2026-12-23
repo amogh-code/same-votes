@@ -27,10 +27,10 @@ npm test                    # recounts every election (Node 20 or newer)
 | `js/engine` | the counting rules, no dependencies. Start with `rules.js` |
 | `js/ui` | the four rooms |
 | `data` | the elections, built by `tools/build` |
-| `tools/build` | turns the source files on the `raw-data` branch into `data` |
+| `tools/build` | turns the downloaded source files into `data` |
 | `tests` | unit tests, brute-force checks and the country checks |
 
-To rebuild the data, check out the `raw-data` branch next to this one and run `RAW=../raw/data/raw node tools/build/index.mjs`. Reading the US sheet needs Python with `openpyxl`.
+The source files are not copied here. `data/SOURCES.tsv` lists every one with its address, publisher and licence. To rebuild the data, download them into a folder with the same paths and run `RAW=that/folder node tools/build/index.mjs`. Reading the US sheet needs Python with `openpyxl`.
 
 ## Second choices
 
@@ -51,4 +51,4 @@ People and parties would behave differently under different rules. This page mov
 
 ## Licences
 
-Code: MIT. Sources and their licences are listed in [`data/raw/SOURCES.tsv`](https://github.com/amogh-code/election-engine/blob/raw-data/data/raw/SOURCES.tsv) on the `raw-data` branch: UK Open Parliament Licence, AEC CC BY 4.0, Germany dl-de/by-2-0, France Licence Ouverte 2.0, Stats NZ CC BY 4.0, Wikipedia CC BY-SA 4.0. Typeface: Archivo, SIL Open Font License (`fonts/OFL.txt`).
+Code: MIT. Sources and their licences are listed in [`data/SOURCES.tsv`](data/SOURCES.tsv): UK Open Parliament Licence, AEC CC BY 4.0, Germany dl-de/by-2-0, France Licence Ouverte 2.0, Stats NZ CC BY 4.0, Wikipedia CC BY-SA 4.0. Typeface: Archivo, SIL Open Font License (`fonts/OFL.txt`).

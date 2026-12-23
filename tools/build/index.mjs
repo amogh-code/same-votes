@@ -1,4 +1,4 @@
-// Builds everything in data/ from the files on the raw-data branch.
+// Builds everything in data/ from the source files listed in data/SOURCES.tsv.
 //   RAW=../ee-raw/data/raw node tools/build/index.mjs [country ...]
 import fs from 'node:fs';
 import path from 'node:path';
