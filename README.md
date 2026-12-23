@@ -2,7 +2,7 @@
 
 Same votes, different parliaments. Real results from seven countries, counted twelve ways, in your browser.
 
-**Open it: https://amogh-code.github.io/election-engine/**
+**Open it: https://amogh-code.github.io/same-votes/**
 
 Built by Amogh Sai Krishnan. More at [All my cool projects](https://amogh-code.github.io/).
 
