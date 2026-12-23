@@ -1,6 +1,7 @@
 {
   "title": "Election Engine",
   "words": "Rerun elections",
+  "play": "play.html",
   "what": [
     "Real votes from seven countries, counted twelve different ways. Pick a rule on a paper ballot and watch every seat walk to its new bench. Same votes, different parliament.",
     "Ten puzzles take you from counting 55 ballots by hand to breaking every voting rule there is, which is Arrow's theorem. A third room opens 346 real Scottish ballot boxes, and a fourth checks the counting against real results while you watch."

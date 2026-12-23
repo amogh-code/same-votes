@@ -52,3 +52,7 @@ People and parties would behave differently under different rules. This page mov
 ## Licences
 
 Code: MIT. Sources and their licences are listed in [`data/SOURCES.tsv`](data/SOURCES.tsv): UK Open Parliament Licence, AEC CC BY 4.0, Germany dl-de/by-2-0, France Licence Ouverte 2.0, Stats NZ CC BY 4.0, Wikipedia CC BY-SA 4.0. Typeface: Archivo, SIL Open Font License (`fonts/OFL.txt`).
+
+## The start page
+
+`index.html` is the start page: what this is, how to use it, then Start. The project itself is `play.html` beside it. The start page is written by [`start/make.mjs`](https://github.com/amogh-code/amogh-code.github.io/tree/main/start) in the home page repo, so change it there. Links with a `?` or `#` skip straight to `play.html`.
