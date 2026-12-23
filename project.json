@@ -1,0 +1,54 @@
+{
+  "title": "Election Engine",
+  "words": "Rerun elections",
+  "what": [
+    "Real votes from seven countries, counted twelve different ways. Pick a rule on a paper ballot and watch every seat walk to its new bench. Same votes, different parliament.",
+    "Ten puzzles take you from counting 55 ballots by hand to breaking every voting rule there is, which is Arrow's theorem. A third room opens 346 real Scottish ballot boxes, and a fourth checks the counting against real results while you watch."
+  ],
+  "pictures": [
+    { "src": "shots/chamber.png", "say": "Every seat, one dot" },
+    { "src": "shots/map.png", "say": "One hexagon per constituency" },
+    { "src": "shots/twelve.png", "say": "One election, twelve parliaments" },
+    { "src": "shots/lines.png", "say": "Win with 40% of the voters" },
+    { "src": "shots/proof.png", "say": "Checked, seat by seat" }
+  ],
+  "know": [
+    "The rule picks the winner as much as the voters do.",
+    "No voting rule is perfect. That is a proven theorem.",
+    "In 2024 the same French votes could have made three different parties come first."
+  ],
+  "use": [
+    "Press Play the demo to see it all in under a minute.",
+    "Choose a country, then mark an X next to a way of counting.",
+    "Switch to Map to see where the seats are, or All twelve to see every parliament side by side.",
+    "Tap a constituency on the map to count that one seat.",
+    "Open Puzzles and start at the top. They get harder as you go."
+  ],
+  "built": [
+    "The counting engine is plain JavaScript with no libraries. Each rule is written from the law or paper that defines it and then checked against a place that really uses it: 6,022 of 6,022 known outcomes match.",
+    "Most countries never ask voters for a second choice, so the page learns the pattern where it is known: official Australian counts, France's real second round and 1.85 million ranked Scottish ballots. Tested on Australian states it had not seen, it named 145 of 150 winners.",
+    "The maps give every constituency one equal dot. A small solver pushes the dots apart, snaps them to a honeycomb and swaps neighbours until states hold together."
+  ],
+  "stack": [
+    { "name": "JavaScript modules", "why": "The whole engine runs in your browser. No server and no build step." },
+    { "name": "Canvas", "why": "Moves up to 650 seats at once without stutter." },
+    { "name": "SVG", "why": "Draws the puzzles so every piece can be dragged." },
+    { "name": "Node test runner", "why": "Recounts every election before each release." },
+    { "name": "GitHub Pages", "why": "Free hosting for a page that is only files." }
+  ],
+  "research": [
+    { "text": "Every ballot paper from Scotland's 2022 council elections, with an independent recount that this engine matches seat for seat.", "source": "Denis Mollison, Heriot-Watt University", "url": "https://www.macs.hw.ac.uk/~denis/stv_elections/SC2022/details.html" },
+    { "text": "Germany's 2025 result by constituency and state, used to check the 2023 election law.", "source": "Federal Returning Officer", "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/opendata/btw25/csv/kerg2.csv" },
+    { "text": "How 2,085 people in Britain put the parties in order after the 2024 election.", "source": "YouGov", "url": "https://yougov.com/en-gb/articles/50091-how-do-britons-rank-the-main-parties" },
+    { "text": "Second choices of 1,089 decided voters in Canada, April 2025.", "source": "Innovative Research Group", "url": "https://innovativeresearch.ca/wp-content/uploads/2025/04/CTM-2504-Wave-3-In-Depth-RELEASE-2025-04-25.pdf" },
+    { "text": "Japan's ruling party had to hand 14 list seats to rivals in 2026. The engine finds the same 14.", "source": "Asia News Network", "url": "https://asianews.network/japans-ruling-party-cedes-14-lower-house-seats-to-other-parties-in-rare-instance-coming-from-landslide-win/" },
+    { "text": "India's 2024 candidate results, all 543 constituencies.", "source": "India Votes Data", "url": "https://github.com/thecont1/india-votes-data" }
+  ],
+  "limits": [
+    "People would vote differently under different rules. This moves the counting, never the voters.",
+    "Second choices are guesses wherever voters were never asked. Seats that hang on a guess are drawn hollow.",
+    "India's file is an unofficial copy. All 543 winners match, but its vote total is 914 higher than the official one.",
+    "Results for New Zealand, Spain, Greece and the Scottish Parliament come from Wikipedia's tables of official figures.",
+    "Condorcet, lottery voting and fair majority are used by no parliament, so they are checked by brute force only."
+  ]
+}
